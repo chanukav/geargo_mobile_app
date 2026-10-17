@@ -51,3 +51,4 @@ node_modules/
 .firebase/
 *-debug.log
 firebase-export*/
+config.bat
