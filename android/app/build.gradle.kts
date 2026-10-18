@@ -62,3 +62,7 @@ flutter {
 dependencies {
     implementation(platform("com.google.firebase:firebase-bom:34.19.0"))
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
